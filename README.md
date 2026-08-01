@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Viktor 👋</h1>
+<h1 align="center">Hey, I'm Viktor </h1>
 
 <p align="center">
 Software Engineering student @ Faculty of Organizational Sciences (FON), University of Belgrade 🇷🇸
