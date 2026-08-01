@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Viktor </h1>
 
 <p align="center">
-Software Engineering student @ Faculty of Organizational Sciences (FON), University of Belgrade 🇷🇸
+Software Engineering student @ Faculty of Organizational Sciences (FON), University of Belgrade 
 </p>
 
 <p align="center">
