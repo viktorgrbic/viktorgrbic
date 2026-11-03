@@ -15,7 +15,7 @@ Software Engineering student @ Faculty of Organizational Sciences (FON), Univers
 
 ### About me
 
-I'm passionate about innovation, teamwork, and continuous learning. I like exploring different layers of software — from backend logic and databases to data-driven systems — rather than sticking to just one niche.
+I'm passionate about innovation, teamwork, and continuous learning. I like exploring different layers of software — from backend logic and databases to data-driven systems — rather than sticking to just one niche. Lately I've been focusing on software design: applying GoF design patterns to build code that is easy to maintain and extend.
 
 Beyond the technical side, I was part of **FON Digital**, where I contributed to the IT sector on two major projects:
 - **DigiCon** — designed an NFT with my team in Blender 3D, focused on unique visuals and attention to detail, and created panels and IG stories in Figma
@@ -27,8 +27,12 @@ I currently work as a **private mentor**, helping students refine their projects
 
 <p align="left">
   <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Design%20Patterns-555555?style=flat"/>
   <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
@@ -38,6 +42,7 @@ I currently work as a **private mentor**, helping students refine their projects
 
 ### Featured projects
 
+- 🧩 **[design-patterns-auto-service](https://github.com/viktorgrbic/design-patterns-auto-service)** — GoF design patterns applied in a Java desktop application (Swing, JDBC, MySQL) for managing car service work orders
 - 🏀 **[Kosarka-Viktor](https://github.com/viktorgrbic/Kosarka-Viktor)** — client-server application in Java
 - 🧗 **[Climbing-Shop-Backend](https://github.com/viktorgrbic/Climbing-Shop-Backend)** — backend for an online shop, built in Java
 - 🧗 **[frontend-Climb-shop](https://github.com/viktorgrbic/frontend-Climb-shop)** — frontend for the online shop, built in JavaScript
@@ -45,6 +50,7 @@ I currently work as a **private mentor**, helping students refine their projects
 ### Currently
 
 - 🎓 Studying Software Engineering @ FON Belgrade
+- 🧩 Implementing GoF design patterns in Java — follow the progress in [design-patterns-auto-service](https://github.com/viktorgrbic/design-patterns-auto-service)
 - 🧑‍🏫 Mentoring students on their personal projects
 - 🚀 Always looking for new challenges that push me to grow — technically and creatively
 
