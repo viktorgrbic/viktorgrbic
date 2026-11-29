@@ -48,7 +48,6 @@ I currently work as a **private mentor**, helping students refine their projects
 ### Featured projects
 
 - 🏋️ **[Teretana-.NET](https://github.com/viktorgrbic/Teretana-.NET)** *(team project, in progress)* — REST API for a gym (trainers, trainings, members, reservations) in ASP.NET Core (.NET 10): layered architecture, CQRS with MediatR, FluentValidation pipeline, Repository + Unit of Work, EF Core code-first (TPH inheritance, many-to-many with payload), JWT authentication, and an AI assistant that answers questions by calling the app's own queries (LLM function calling with Microsoft.Extensions.AI)
-- 🧩 **[design-patterns-auto-service](https://github.com/viktorgrbic/design-patterns-auto-service)** — GoF design patterns applied in a Java desktop application (Swing, JDBC, MySQL) for managing car service work orders
 - 🏀 **[Kosarka-Viktor](https://github.com/viktorgrbic/Kosarka-Viktor)** — client-server application in Java
 - 🧗 **[Climbing-Shop-Backend](https://github.com/viktorgrbic/Climbing-Shop-Backend)** — backend for an online shop, built in Java
 - 🧗 **[frontend-Climb-shop](https://github.com/viktorgrbic/frontend-Climb-shop)** — frontend for the online shop, built in JavaScript
