@@ -15,11 +15,9 @@ Software Engineering student @ Faculty of Organizational Sciences (FON), Univers
 
 ### About me
 
-Software Engineering student who mostly works on the backend: REST APIs in Java and C#, the database behind them, and a React frontend when the project needs one.
-
-Most of what I know comes from building things, from a Java client-server app with sockets and threads to web apps in Spring Boot, ASP.NET Core and Node.js.
-
-Besides my own code, I mentor students on their projects, and I helped organize the DigiHack event with **FON Digital**.
+Software Engineering student based in Belgrade, building web and desktop applications with a focus on the backend. Curious 
+about how things work and used to taking a project from the first idea to a finished application. Outside of classes, involved in 
+student projects and events, and always ready to learn something new.
 
 ### Tech stack
 
