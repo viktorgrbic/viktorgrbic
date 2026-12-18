@@ -15,42 +15,37 @@ Software Engineering student @ Faculty of Organizational Sciences (FON), Univers
 
 ### About me
 
-I'm passionate about innovation, teamwork, and continuous learning. I like exploring different layers of software — from backend logic and databases to data-driven systems — rather than sticking to just one niche. Lately I've been focusing on software design: applying GoF design patterns to build code that is easy to maintain and extend, and building layered .NET backends with CQRS and clean separation of concerns.
+I'm a curious person who likes understanding how things work and turning ideas into something people can use. I enjoy learning new things, working in a team and looking at a problem from more than one angle.
 
-Beyond the technical side, I was part of **FON Digital**, where I contributed to the IT sector on two major projects:
-- **DigiCon** — designed an NFT with my team in Blender 3D, focused on unique visuals and attention to detail, and created panels and IG stories in Figma
-- **DigiHack** — handled event logistics, communication, and organization to help ensure the event's success
-
-I currently work as a **private mentor**, helping students refine their projects and present their work effectively and professionally.
+I care about doing things properly and keeping them simple, and I like sharing what I learn with others. Outside of lectures, I've been part of student projects at **FON Digital**, where I met great people and learned a lot about teamwork.
 
 ### Tech stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Design%20Patterns-555555?style=flat"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
+  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logoColor=white" alt="EF Core"/>
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white" alt="JUnit"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black" alt="Swagger"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Design%20Patterns-555555?style=flat" alt="Design Patterns"/>
 </p>
 
 ### Featured projects
-- 🏋️ **[Gym-.NET](https://github.com/viktorgrbic/Teretana-.NET)** — REST API for a gym (trainers, trainings, members, reservations) in ASP.NET Core (.NET 10): layered architecture, CQRS with MediatR, FluentValidation pipeline, Repository + Unit of Work, EF Core code-first (TPH inheritance, many-to-many with payload), JWT authentication, and an AI assistant that answers questions by calling the app's own queries (LLM function calling with Microsoft.Extensions.AI)
+- 🏋️ **[Gym-.NET](https://github.com/viktorgrbic/Gym-.NET)** — REST API for managing a gym, built with ASP.NET Core, with an AI assistant
 - 🧩 **[design-patterns-auto-service](https://github.com/viktorgrbic/design-patterns-auto-service)** — all 23 GoF design patterns (creational, structural and behavioral) implemented in Java (Swing + MySQL) on a car service work-order domain, one project per pattern, with full documentation
-- 🏀 **[Kosarka-Viktor](https://github.com/viktorgrbic/Kosarka-Viktor)** — client-server application in Java
-- 🧗 **[Climbing-Shop-Backend](https://github.com/viktorgrbic/Climbing-Shop-Backend)** — backend for an online shop, built in Java
-- 🧗 **[frontend-Climb-shop](https://github.com/viktorgrbic/frontend-Climb-shop)** — frontend for the online shop, built in JavaScript
+- 🏀 **[Basketball-Viktor](https://github.com/viktorgrbic/Basketball-Viktor)** — client-server application in Java
+- 🧗 **[Climbing-Shop](https://github.com/viktorgrbic/Climbing-Shop)** — full-stack online shop, built with Spring Boot and React
 
 ### Currently
 
