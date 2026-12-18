@@ -15,9 +15,11 @@ Software Engineering student @ Faculty of Organizational Sciences (FON), Univers
 
 ### About me
 
-I'm a curious person who likes understanding how things work and turning ideas into something people can use. I enjoy learning new things, working in a team and looking at a problem from more than one angle.
+Software Engineering student who mostly works on the backend: REST APIs in Java and C#, the database behind them, and a React frontend when the project needs one.
 
-I care about doing things properly and keeping them simple, and I like sharing what I learn with others. Outside of lectures, I've been part of student projects at **FON Digital**, where I met great people and learned a lot about teamwork.
+Most of what I know comes from building things, from a Java client-server app with sockets and threads to web apps in Spring Boot, ASP.NET Core and Node.js.
+
+Besides my own code, I mentor students on their projects, and I helped organize the DigiHack event with **FON Digital**.
 
 ### Tech stack
 
